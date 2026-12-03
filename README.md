@@ -1,6 +1,6 @@
 # Hi, I'm Shubham Gadhe
 
-**Software Development Engineer | Java Backend Developer | Spring Boot | REST APIs | MySQL | AWS**
+**Associate Software Engineer | Java Backend Developer | Spring Boot | REST APIs | MySQL | AWS**
 
 MCA Graduate (2026) | 6-Month Java Backend Experience | Open to Software Engineering Opportunities
 
@@ -48,7 +48,7 @@ Data Structures & Algorithms · Object-Oriented Programming · DBMS · Operating
 
 ## Experience
 
-### Software Backend Developer — GTL Software Pvt. Ltd., Pune
+### Associate Software Engineer — GTL Software Pvt. Ltd., Pune
 
 **January 2026 – June 2026**
 
